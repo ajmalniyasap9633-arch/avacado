@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "name": "Fresh Apples",
+    "category": "Fruits",
+    "description": "Fresh and crispy red apples.",
+    "price": 120,
+    "unit": "kg",
+    "image": "🍎"
+  },
+  {
+    "id": 2,
+    "name": "Bananas",
+    "category": "Fruits",
+    "description": "Naturally sweet fresh bananas.",
+    "price": 60,
+    "unit": "kg",
+    "image": "🍌"
+  },
+  {
+    "id": 3,
+    "name": "Fresh Oranges",
+    "category": "Fruits",
+    "description": "Juicy and refreshing oranges.",
+    "price": 90,
+    "unit": "kg",
+    "image": "🍊"
+  },
+  {
+    "id": 4,
+    "name": "Green Grapes",
+    "category": "Fruits",
+    "description": "Sweet and seedless green grapes.",
+    "price": 140,
+    "unit": "kg",
+    "image": "🍇"
+  },
+  {
+    "id": 5,
+    "name": "Mango",
+    "category": "Fruits",
+    "description": "Sweet and juicy seasonal mangoes.",
+    "price": 150,
+    "unit": "kg",
+    "image": "🥭"
+  },
+  {
+    "id": 6,
+    "name": "Watermelon",
+    "category": "Fruits",
+    "description": "Fresh and juicy summer watermelon.",
+    "price": 40,
+    "unit": "kg",
+    "image": "🍉"
+  },
+  {
+    "id": 7,
+    "name": "Fresh Tomatoes",
+    "category": "Vegetables",
+    "description": "Ripe and juicy farm fresh tomatoes.",
+    "price": 50,
+    "unit": "kg",
+    "image": "🍅"
+  },
+  {
+    "id": 8,
+    "name": "Potatoes",
+    "category": "Vegetables",
+    "description": "Fresh everyday cooking potatoes.",
+    "price": 45,
+    "unit": "kg",
+    "image": "🥔"
+  },
+  {
+    "id": 9,
+    "name": "Carrots",
+    "category": "Vegetables",
+    "description": "Crunchy and fresh farm carrots.",
+    "price": 70,
+    "unit": "kg",
+    "image": "🥕"
+  },
+  {
+    "id": 10,
+    "name": "Broccoli",
+    "category": "Vegetables",
+    "description": "Fresh green broccoli florets.",
+    "price": 100,
+    "unit": "kg",
+    "image": "🥦"
+  },
+  {
+    "id": 11,
+    "name": "Onions",
+    "category": "Vegetables",
+    "description": "Fresh red onions for everyday cooking.",
+    "price": 55,
+    "unit": "kg",
+    "image": "🧅"
+  },
+  {
+    "id": 12,
+    "name": "Fresh Milk",
+    "category": "Dairy",
+    "description": "Pure and fresh full cream milk.",
+    "price": 70,
+    "unit": "litre",
+    "image": "🥛"
+  },
+  {
+    "id": 13,
+    "name": "Cheese",
+    "category": "Dairy",
+    "description": "Creamy cheese slices for your meals.",
+    "price": 120,
+    "unit": "200g",
+    "image": "🧀"
+  },
+  {
+    "id": 14,
+    "name": "Fresh Butter",
+    "category": "Dairy",
+    "description": "Smooth and creamy salted butter.",
+    "price": 65,
+    "unit": "100g",
+    "image": "🧈"
+  },
+  {
+    "id": 15,
+    "name": "Fresh Bread",
+    "category": "Bakery",
+    "description": "Soft and freshly baked white bread.",
+    "price": 45,
+    "unit": "pack",
+    "image": "🍞"
+  },
+  {
+    "id": 16,
+    "name": "Croissant",
+    "category": "Bakery",
+    "description": "Buttery and flaky golden croissants.",
+    "price": 80,
+    "unit": "pack",
+    "image": "🥐"
+  },
+  {
+    "id": 17,
+    "name": "Eggs",
+    "category": "Dairy",
+    "description": "Fresh farm eggs.",
+    "price": 75,
+    "unit": "6 pcs",
+    "image": "🥚"
+  },
+  {
+    "id": 18,
+    "name": "Orange Juice",
+    "category": "Beverages",
+    "description": "Refreshing 100% orange juice.",
+    "price": 110,
+    "unit": "litre",
+    "image": "🧃"
+  },
+  {
+    "id": 19,
+    "name": "Mineral Water",
+    "category": "Beverages",
+    "description": "Pure and refreshing drinking water.",
+    "price": 20,
+    "unit": "litre",
+    "image": "💧"
+  },
+  {
+    "id": 20,
+    "name": "Coffee",
+    "category": "Beverages",
+    "description": "Rich and aromatic ground coffee.",
+    "price": 180,
+    "unit": "250g",
+    "image": "☕"
+  },
+  {
+    "id": 21,
+    "name": "White Rice",
+    "category": "Essentials",
+    "description": "Premium quality everyday white rice.",
+    "price": 65,
+    "unit": "kg",
+    "image": "🍚"
+  },
+  {
+    "id": 22,
+    "name": "Wheat Flour",
+    "category": "Essentials",
+    "description": "Fine wheat flour for everyday cooking.",
+    "price": 55,
+    "unit": "kg",
+    "image": "🌾"
+  },
+  {
+    "id": 23,
+    "name": "Cooking Oil",
+    "category": "Essentials",
+    "description": "Light and versatile cooking oil.",
+    "price": 150,
+    "unit": "litre",
+    "image": "🫗"
+  },
+  {
+    "id": 24,
+    "name": "Sugar",
+    "category": "Essentials",
+    "description": "Fine white sugar for everyday use.",
+    "price": 48,
+    "unit": "kg",
+    "image": "🧂"
+  }
+]
